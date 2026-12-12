@@ -1,0 +1,40 @@
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local test/build output
+dist/
+build/
+coverage/
+node_modules/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.temp
+*.local
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+private/
+
+# Generated browser/test artifacts
+screenshots/
+test-results/
+reports/
+
+# Private project notes kept outside the public repository
+ARCHITECTURE.md
+DEVELOPMENT.md
+ROADMAP.md
+STATUS.md
+PORTFOLIO.md
+GRAPHQL-GUIDE.md
