@@ -38,16 +38,4 @@ The extension is designed for authorized testing and learning. Findings are sign
 
 The extension currently needs DevTools to be open because it uses the Chrome DevTools Network API.
 
-## Repository hygiene
-
-Do not commit captured request/response data, session headers, cookies, tokens, private lab URLs, or screenshots containing personal information. Review `git diff` before publishing. See [SECURITY.md](SECURITY.md).
-
-## Documentation
-
-- [ARCHITECTURE.md](ARCHITECTURE.md) — components and data flow.
-- [DEVELOPMENT.md](DEVELOPMENT.md) — local setup and testing.
-- [ROADMAP.md](ROADMAP.md) — planned features.
-- [STATUS.md](STATUS.md) — verified functionality and known limitations.
-- [PORTFOLIO.md](PORTFOLIO.md) — GitHub and CV-ready descriptions.
-- [GRAPHQL-GUIDE.md](GRAPHQL-GUIDE.md) — GraphQL and tool learning notes.
 
